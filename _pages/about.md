@@ -10,6 +10,7 @@ I am a first-year PhD student studying computer science and robotics at the Univ
 
 <h1 class="page__title">Recent Updates</h1>
 
+- 11/2026: Attended the finals of the [DARPA Triage Challenge]({{ '/research/darpa-triage' | relative_url }}) as a part of Team PRONTO, placing 4th of 10 teams.
 - 08/2026: Started my PhD at the University of Pennsylvania under Dr. Camillo J. Taylor.
 - 07/2026: Presented my poster ["Slit Apertures for Fourier Ptychography"]({{ '/research/fp-proj' | relative_url }}) at [ICCP 2026](https://iccp2026.iccp-conference.org/){:target="_blank" :rel="noopener noreferrer"}.
 - 05/2026: Defended my undergraduate thesis on the [computational simulation of color blindness]({{ '/research/gems-proj' | relative_url }}).
